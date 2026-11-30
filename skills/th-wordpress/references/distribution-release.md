@@ -1,0 +1,9 @@
+# Distribution, free/pro and secure updates
+
+Inspect current package identities, version authority, build pipeline, license terms, supported update channel and marketplace requirements. Keep one canonical version per released package and deterministic, reviewed distribution artifacts. Preserve public hooks, option keys, text domains, existing license identifiers and compatibility contracts. Do not ship development secrets, test data or unused build files.
+
+For free/pro products establish explicit dependency and feature ownership. Keep the free product functional according to its stated contract; do not duplicate core behavior in the extension or bypass entitlement checks. A missing license service must follow the approved failure policy, not fabricate license success or unexpectedly destroy merchant functionality. Verify provider-specific activation, renewal, update and revocation contracts; no guessed vendor endpoints.
+
+For WordPress.org, review the current official Plugin Directory or theme requirements before preparing publication, including permitted monetization, external services, privacy, licensing, readable source/build instructions and update behavior. Do not assume commercial marketplace rules are identical. Verify exact release headers, readme metadata, tested versions, stable tag and distribution inventory as applicable. No fabricated compatibility or marketplace approval.
+
+Test installable ZIP from a clean site and upgrade from representative previous releases, including free/pro combinations and dependency absence. Verify update integrity, authorized distribution and documented rollback or forward recovery. Commit, tag, publish, SVN upload, marketplace submission and live deployment are distinct permissions. Do not execute them without explicit authorization.

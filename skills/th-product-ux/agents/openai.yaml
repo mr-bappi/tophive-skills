@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product & UX Strategy"
+  short_description: "Product discovery, requirements, user flows and prioritization"
+  default_prompt: "Use $th-product-ux to inspect available product evidence, define the user problem and deliver a prioritized, testable product or UX decision."
+policy:
+  allow_implicit_invocation: true

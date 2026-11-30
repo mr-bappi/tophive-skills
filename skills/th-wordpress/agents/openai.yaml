@@ -1,0 +1,6 @@
+interface:
+  display_name: "WordPress Product Engineering"
+  short_description: "Plugins, themes, blocks, WooCommerce and secure releases"
+  default_prompt: "Use $th-wordpress to inspect the actual WordPress product, verify installed platform contracts, implement the authorized scope and report compatibility checks and blockers."
+policy:
+  allow_implicit_invocation: true

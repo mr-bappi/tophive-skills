@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design System Engineering"
+  short_description: "Tokens, accessible components, themes and governance"
+  default_prompt: "Use $th-design-system to inspect the existing UI foundations, implement the authorized reusable system contract, preserve consumers, and verify actual behavior."
+policy:
+  allow_implicit_invocation: true

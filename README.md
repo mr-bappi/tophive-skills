@@ -1,14 +1,56 @@
 # TopHive Skills — Public Distribution
 
-Install open, approved skills from this repository. The website source, templates, QA and Publisher belong to the private Design Lab repository.
-
-Install: `npx skills add mr-bappi/tophive-skills -g`
+Install reviewed skills. Website source, templates, QA and Publisher remain private.
 
 Website: https://lab.tophive.dev/
 
-Published source: `skills/tophive-design/SKILL.md`.
-Current package: `downloads/tophive-design-skill.zip`
+## Web & UI Design — v2.1.0 (Preview)
 
-## Current release: v1.13.0 (Preview)
+Install: `npx skills add mr-bappi/tophive-skills --skill th-design -g`
+Source: `skills/th-design/SKILL.md`
+Package: `downloads/th-design-skill.zip`
 
-41 packaged files. Package integrity and source correspondence are verified. Independent real-agent quality benchmarks and installed-client verification are pending; this is not a stable quality lock. Existing installations require an explicit update.
+## AI Agent Engineering — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-agents -g`
+Source: `skills/th-agents/SKILL.md`
+Package: `downloads/th-agents-skill.zip`
+
+## Brand & Visual Identity — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-brand -g`
+Source: `skills/th-brand/SKILL.md`
+Package: `downloads/th-brand-skill.zip`
+
+## Design System Engineering — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-design-system -g`
+Source: `skills/th-design-system/SKILL.md`
+Package: `downloads/th-design-system-skill.zip`
+
+## Development Architecture — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-dev -g`
+Source: `skills/th-dev/SKILL.md`
+Package: `downloads/th-dev-skill.zip`
+
+## Product & UX Strategy — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-product-ux -g`
+Source: `skills/th-product-ux/SKILL.md`
+Package: `downloads/th-product-ux-skill.zip`
+
+## Quality & Performance Audit — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-quality -g`
+Source: `skills/th-quality/SKILL.md`
+Package: `downloads/th-quality-skill.zip`
+
+## WordPress Product Engineering — v1.1.0 (Preview)
+
+Install: `npx skills add mr-bappi/tophive-skills --skill th-wordpress -g`
+Source: `skills/th-wordpress/SKILL.md`
+Package: `downloads/th-wordpress-skill.zip`
+
+Historical package: `downloads/tophive-design-skill.zip` (v1.13.0); current identity: `th-design`.
+Preview packages are not stable quality claims. Client installation requires separate verification.

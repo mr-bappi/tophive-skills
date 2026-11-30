@@ -1,0 +1,6 @@
+interface:
+  display_name: "Development Architecture"
+  short_description: "Software architecture, debugging and verification"
+  default_prompt: "Use $th-dev to inspect the actual project, implement authorized engineering work, preserve approved architecture, and report verified checks and blockers."
+policy:
+  allow_implicit_invocation: true

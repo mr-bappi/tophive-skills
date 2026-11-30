@@ -1,0 +1,6 @@
+interface:
+  display_name: "Brand & Visual Identity"
+  short_description: "Original brand identity, art direction and guidelines"
+  default_prompt: "Use $th-brand to establish the brand brief, develop an original identity or art direction, preserve approved assets, and verify the actual deliverables and rights."
+policy:
+  allow_implicit_invocation: true

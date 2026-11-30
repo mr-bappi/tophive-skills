@@ -1,24 +1,159 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-24",
-  "count": 1,
+  "updated": "2026-11-26",
+  "count": 8,
   "skills": [
     {
-      "slug": "tophive-design",
+      "slug": "th-design",
       "name": "Web & UI Design",
-      "version": "1.13.0",
+      "version": "2.1.0",
       "category": "Design",
       "description": "Premium websites, complex dashboards, product interfaces and motion experiences",
-      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/tophive-design",
-      "download": "downloads/tophive-design-skill.zip",
-      "sha256": "f08772936caf9152b67e8be0d6296941d1651653012c58ff7705c864d75b4315",
-      "install": "npx skills add mr-bappi/tophive-skills -g",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-design",
+      "download": "downloads/th-design-skill.zip",
+      "sha256": "ec036fc077849c52cb885a662e5a4b51e920334704a727629e064f9008b0ea03",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-design -g",
       "tags": [
         "Websites",
         "Dashboards",
         "UI review"
       ],
       "release_channel": "preview"
+    },
+    {
+      "slug": "th-agents",
+      "name": "AI Agent Engineering",
+      "version": "1.1.0",
+      "category": "Development",
+      "description": "Reliable agent architecture, MCP and tool contracts, context, approvals, durable workflows and evaluation.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-agents",
+      "download": "downloads/th-agents-skill.zip",
+      "sha256": "adc96b55ef52f722da02201820d0284c4056bb8b390886b203c925b0f0a06580",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-agents -g",
+      "tags": [
+        "AI Agents",
+        "MCP",
+        "Automation",
+        "Evaluation"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-brand",
+      "name": "Brand & Visual Identity",
+      "version": "1.1.0",
+      "category": "Design",
+      "description": "Original brand identity, naming direction, logo concepts, visual language, art direction and asset guidelines.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-brand",
+      "download": "downloads/th-brand-skill.zip",
+      "sha256": "754766eb249aa37e316227ee44b34594c981403dec6f46413ade08b5e46cdd42",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-brand -g",
+      "tags": [
+        "Brand Identity",
+        "Logo",
+        "Art Direction",
+        "Guidelines"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-design-system",
+      "name": "Design System Engineering",
+      "version": "1.1.0",
+      "category": "Design",
+      "description": "Reusable token architecture, accessible component contracts, theming, integration and governed adoption.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-design-system",
+      "download": "downloads/th-design-system-skill.zip",
+      "sha256": "2f3355c55fac36ed0e6ba8321bc8fce8d31e53d3e4984dcc1f4dd808aa75a34b",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-design-system -g",
+      "tags": [
+        "Tokens",
+        "Components",
+        "Theming",
+        "Accessibility"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-dev",
+      "name": "Development Architecture",
+      "version": "1.1.0",
+      "category": "Development",
+      "description": "Maintainable software architecture, secure implementation, root-cause debugging, migrations and evidence-based verification.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-dev",
+      "download": "downloads/th-dev-skill.zip",
+      "sha256": "44d9ea6555679045c52b59839fa230f9a1ee07d349a21a6cac2b1df12b0bb704",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-dev -g",
+      "tags": [
+        "Architecture",
+        "Engineering",
+        "Security",
+        "Testing"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-product-ux",
+      "name": "Product & UX Strategy",
+      "version": "1.1.0",
+      "category": "Product",
+      "description": "Evidence-led discovery, requirements, task flows, usability research, prioritization and outcome measurement.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-product-ux",
+      "download": "downloads/th-product-ux-skill.zip",
+      "sha256": "c3f3e47838ee96cfaac4dad60e7e755645a439f20f6ea7d713a1581eab8f38f1",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-product-ux -g",
+      "tags": [
+        "Product Strategy",
+        "UX Research",
+        "User Flows",
+        "Roadmaps"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-quality",
+      "name": "Quality & Performance Audit",
+      "version": "1.1.0",
+      "category": "Quality",
+      "description": "Independent source, runtime, accessibility, performance, security and release readiness audits with reproducible evidence.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-quality",
+      "download": "downloads/th-quality-skill.zip",
+      "sha256": "edfab46562f35699529f2cc94bf7f0bc71e78681b9a051c3d1ec3c1c9147c7bf",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-quality -g",
+      "tags": [
+        "Audit",
+        "Performance",
+        "Accessibility",
+        "Release Readiness"
+      ],
+      "release_channel": "preview"
+    },
+    {
+      "slug": "th-wordpress",
+      "name": "WordPress Product Engineering",
+      "version": "1.1.0",
+      "category": "Development",
+      "description": "Secure plugin and theme engineering, Gutenberg, WooCommerce, lifecycle, compatibility and distribution.",
+      "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-wordpress",
+      "download": "downloads/th-wordpress-skill.zip",
+      "sha256": "dc0fc75f95f82a46a98b56170e7c6afd8fce486bf6b9f08ba34c4f5e838b8050",
+      "install": "npx skills add mr-bappi/tophive-skills --skill th-wordpress -g",
+      "tags": [
+        "WordPress",
+        "WooCommerce",
+        "Gutenberg",
+        "Plugins"
+      ],
+      "release_channel": "preview"
+    }
+  ],
+  "historical_downloads": [
+    {
+      "slug": "tophive-design",
+      "canonical_slug": "th-design",
+      "version": "1.13.0",
+      "download": "downloads/tophive-design-skill.zip",
+      "sha256": "f08772936caf9152b67e8be0d6296941d1651653012c58ff7705c864d75b4315"
     }
   ]
 }

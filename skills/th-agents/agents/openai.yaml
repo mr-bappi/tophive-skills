@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Agent Engineering"
+  short_description: "Agent systems, MCP, tool contracts, safety and evaluation"
+  default_prompt: "Use $th-agents to inspect the actual agent system, implement the authorized workflow with bounded tools and approval gates, and verify execution evidence."
+policy:
+  allow_implicit_invocation: true

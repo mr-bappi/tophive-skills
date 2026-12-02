@@ -45,7 +45,15 @@ Operational usability is the floor, not visual excellence. New applications must
 
 **Prompt provenance:** For BUILD/REFINE apply references/prompt-provenance.md at entry and handoff; preserve exact original when available, decisions, approved revisions and reconstructed recreation brief. scripts/prompt-lineage.py supports verification but does not recover chat history.
 
-Read accessible target AGENTS.md, approved decisions, actual code, docs and assets first. The optional master library is available only with authorized filesystem access; never assume a cloud client has local files.
+**Source-linked knowledge retrieval:** `references/design-knowledge.json` catalogs existing guidance. For visual tasks with a resolved mode and surface, optionally run `python3 scripts/knowledge-index.py search "data table pagination" --surface application --mode BUILD --limit 3` from the skill directory. Use `--category` to narrow the results and `--include-section` only when source text is needed. Results contain ranked source anchors and hashes; scores are lexical relevance, not confidence or design recommendations. Search is optional, English-curated, offline, and never replaces mandatory routing or quality gates. On NO_MATCH, unavailable Python or failed validation, read the relevant canonical references directly. Do not search for CONTENT/SEO handoff. For integrity checks use `python3 scripts/knowledge-index.py validate`.
+
+Read accessible target AGENTS.md, approved decisions, actual code, docs and assets first.
+
+**Optional design decision brief:** After resolving scope and actual project evidence, use references/design-decision-brief.md and `python3 scripts/design-decision.py --brief <path or ->` for an advisory source-linked draft. Preserve approved decisions, report conflicts and unresolved facts, compare actual alternatives, and apply every relevant mandatory gate. The CLI does not authorize edits or generate a final design.
+
+**Optional project design memory:** When the user authorizes persistent project decisions, use references/project-design-memory.md and `scripts/project-design.py` to bind existing approved sources and token authorities, resolve exact-page overrides, and pass effective locks into the advisory decision engine. Existing source wins; no parallel token registry, automatic writes, or assumed cross-page runtime consistency.
+
+**Optional catalog discovery:** When authorized local Design Lab or UIWisp sources are available, consult references/catalog-discovery.md and `scripts/catalog-discovery.py` for metadata-only pattern/component retrieval and source evidence. Never infer rights from a tier, auto-install, copy protected code, or override target project tokens. The optional master library is available only with authorized filesystem access; never assume a cloud client has local files.
 
 ## 3. Execute rather than pause unnecessarily
 
@@ -64,6 +72,8 @@ On new website builds, perform pre-render creative veto, inspect initial render,
 For advanced applications record component interaction/state matrices, large-grid representative fixture sizes, 3D fallback states, video playback/export evidence and motion start/mid/end/reduced-motion recordings where relevant. Reference documentation and static tests cannot prove functional runtime behavior or blinded creative quality.
 
 When Node + Puppeteer + Chrome are actually available for a **local** page, use bundled `scripts/visual-smoke.cjs --url <local URL> --out <local screenshots directory>` for viewport screenshots, image/overflow/runtime error evidence; the user agent must still review visual craft and accessibility manually. The script cannot self-grant tool access or deploy.
+
+**Optional integrated acceptance evidence:** Use references/design-acceptance.md and `scripts/design-acceptance.py` to aggregate current decisions, project bindings, catalog reuse, canonical G/U/MT checks, visual-smoke and visual-critic records. REVIEW_READY is record completeness only, never independent visual acceptance or release authorization. Missing evidence stays NOT TESTED.
 
 Before final handoff, when project files are accessible, update the final recreation brief from accepted implementation and meaningful QA; verify its prompt provenance digests. Do not treat final prompt text as a guarantee of pixel-perfect recreation. Preserve source assets/screenshots separately for reliable rebuilding.
 

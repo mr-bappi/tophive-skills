@@ -1,0 +1,681 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "product-website",
+      "category": "product-type",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "landing page",
+        "product marketing",
+        "SaaS website",
+        "positioning"
+      ],
+      "source": {
+        "reference": "references/website-workflow.md",
+        "heading": "Evidence and positioning",
+        "sha256": "7e5f3e7c0becea9aa4a24f3137c2d0e566858580022de69f7474dd56d10ad2f2"
+      }
+    },
+    {
+      "id": "product-dashboard",
+      "category": "product-type",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "dashboard",
+        "admin panel",
+        "workspace",
+        "operations"
+      ],
+      "source": {
+        "reference": "references/dashboard-workflow.md",
+        "heading": "Operational layout decisions",
+        "sha256": "ffe91f047b5e97ad2c2c122489919d7ef13a212323e132735a28b7fc6a20ed28"
+      }
+    },
+    {
+      "id": "product-unknown",
+      "category": "product-type",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "short prompt",
+        "unknown product",
+        "product context",
+        "evidence"
+      ],
+      "source": {
+        "reference": "references/short-prompt-intelligence.md",
+        "heading": "1. Resolve identity and evidence in priority order",
+        "sha256": "0076ee944daa82ae1abb9cb01ca8d412c24063b96c33057a2a1875dacc24d7c1"
+      }
+    },
+    {
+      "id": "product-interaction",
+      "category": "product-type",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "product demo",
+        "interactive tool",
+        "user job",
+        "proof"
+      ],
+      "source": {
+        "reference": "references/product-experience-engine.md",
+        "heading": "1 — Identify the authentic job",
+        "sha256": "7f3417bf1ecc0224dcfe134a08e42019ad3e66c26cf1b90152bb5765a558743f"
+      }
+    },
+    {
+      "id": "art-reference-study",
+      "category": "art-direction",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "visual inspiration",
+        "creative reference",
+        "art direction",
+        "anti-reference"
+      ],
+      "source": {
+        "reference": "references/art-direction-library.md",
+        "heading": "Study method (required for fresh brand builds)",
+        "sha256": "e575cf89f69009562074c1e368f05fa7811972930910be8622499176cc774839"
+      }
+    },
+    {
+      "id": "art-topology",
+      "category": "art-direction",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "editorial",
+        "object stage",
+        "catalog",
+        "timeline",
+        "comparison",
+        "spatial"
+      ],
+      "source": {
+        "reference": "references/art-direction-library.md",
+        "heading": "Eight original topology studies (see portable atlas)",
+        "sha256": "27968e7e5f5fb44c03c486b43b0addee3d5a75d8a064a6152b380c1c97d07a6d"
+      }
+    },
+    {
+      "id": "art-signature",
+      "category": "art-direction",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "signature object",
+        "brand identity",
+        "visual concept",
+        "originality"
+      ],
+      "source": {
+        "reference": "references/creative-direction.md",
+        "heading": "Signature before surface",
+        "sha256": "33ec6e95d16efc9706e9eb8441b33cfa60b13e845ac7536db44b6c0919bc9d81"
+      }
+    },
+    {
+      "id": "art-workspace",
+      "category": "art-direction",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "product language",
+        "application design",
+        "dashboard polish",
+        "visual craft"
+      ],
+      "source": {
+        "reference": "references/application-visual-craft.md",
+        "heading": "2. Design a distinctive but usable product language",
+        "sha256": "3a950e8bb711521c5aa3b9a251dd33ad6b842e47611139a53404ab3192272294"
+      }
+    },
+    {
+      "id": "composition-territory",
+      "category": "composition",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "hero layout",
+        "reading path",
+        "information architecture",
+        "composition"
+      ],
+      "source": {
+        "reference": "references/composition-engine.md",
+        "heading": "1 — Information job and composition territory",
+        "sha256": "f1707b980bb0e817cbae93cfbf054e14a2f22351d79a88e66b55e664a20bf912"
+      }
+    },
+    {
+      "id": "composition-alternatives",
+      "category": "composition",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "creative alternatives",
+        "concept selection",
+        "visual hierarchy",
+        "proof placement"
+      ],
+      "source": {
+        "reference": "references/composition-engine.md",
+        "heading": "2A — Creative selection: compare *outcomes*, not visual fashion",
+        "sha256": "63e296c88352941a8b7ce3b828b8f9e4aab988cda3e3ff69a01b276caa84440c"
+      }
+    },
+    {
+      "id": "composition-grid",
+      "category": "composition",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "grid",
+        "gutter",
+        "responsive layout",
+        "columns",
+        "breakpoint"
+      ],
+      "source": {
+        "reference": "references/composition-engine.md",
+        "heading": "3 — Grid Ruler Studio, not a 12-column mandate",
+        "sha256": "1261931bcecbabe3e6530082cb0e01d8b7f086fdae48ffa2e6194c363003a8bb"
+      }
+    },
+    {
+      "id": "composition-sections",
+      "category": "composition",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "landing sections",
+        "section rhythm",
+        "page narrative",
+        "repetition"
+      ],
+      "source": {
+        "reference": "references/composition-engine.md",
+        "heading": "4 — Section topology contract",
+        "sha256": "475649923dcdd3267cda3b0a13458e913cc55ca2936c6765f657c62557db6551"
+      }
+    },
+    {
+      "id": "composition-app",
+      "category": "composition",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "workspace layout",
+        "sidebar",
+        "dashboard composition",
+        "information density"
+      ],
+      "source": {
+        "reference": "references/application-visual-craft.md",
+        "heading": "1. Select an operational composition, not a dashboard starter template",
+        "sha256": "d59728a5315e938b9d2c2fe95cc79ff5f4f7309cdd606bc771c2d6fe1097c773"
+      }
+    },
+    {
+      "id": "type-roles",
+      "category": "typography",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "font pairing",
+        "font roles",
+        "type hierarchy",
+        "display font",
+        "tabular numerals"
+      ],
+      "source": {
+        "reference": "references/typography-intelligence.md",
+        "heading": "Font roles before specific families",
+        "sha256": "caa72f2360bb204af15de76f5d1470c581d383a5587755002280dc8ff79823a5"
+      }
+    },
+    {
+      "id": "type-selection",
+      "category": "typography",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "font selection",
+        "Bangla",
+        "font licensing",
+        "fallback",
+        "font loading"
+      ],
+      "source": {
+        "reference": "references/typography-intelligence.md",
+        "heading": "Selection matrix",
+        "sha256": "83178b8673112e6e5afa1ee6fd156f7e6013765ffa9777a19e2bb8af8e53f352"
+      }
+    },
+    {
+      "id": "type-system",
+      "category": "typography",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE"
+      ],
+      "terms": [
+        "type scale",
+        "line height",
+        "font size",
+        "responsive typography",
+        "text overflow"
+      ],
+      "source": {
+        "reference": "references/typography-intelligence.md",
+        "heading": "Type system build",
+        "sha256": "53592853bdf31b7958cbcd36e14a7b419425b1b5489e235458d14d8e64a5cab5"
+      }
+    },
+    {
+      "id": "type-qa",
+      "category": "typography",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "font audit",
+        "zoom",
+        "readability",
+        "heading order"
+      ],
+      "source": {
+        "reference": "references/typography-intelligence.md",
+        "heading": "Typography QA",
+        "sha256": "0f3e6d6dd39ec049ccb3ab78e9846ddfcccb0b114eacc8e4a1f9aa39c9e1f2fb"
+      }
+    },
+    {
+      "id": "color-marketing",
+      "category": "color",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "color palette",
+        "accent color",
+        "contrast",
+        "semantic color",
+        "radius"
+      ],
+      "source": {
+        "reference": "references/design-principles.md",
+        "heading": "Color, components and motion",
+        "sha256": "19643c85184205760a20135e4f7bcda77fae16e1fdbb455b4cb2f151dc779010"
+      }
+    },
+    {
+      "id": "color-creative",
+      "category": "color",
+      "surface": "marketing",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "color direction",
+        "brand color",
+        "palette",
+        "visual tone"
+      ],
+      "source": {
+        "reference": "references/creative-direction.md",
+        "heading": "Type, color and motion craft",
+        "sha256": "325cb776b40b121f3962abab46a098e0c0d9e75aa43832c69fa8fc72d0c8a92c"
+      }
+    },
+    {
+      "id": "color-app",
+      "category": "color",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "theme",
+        "color tokens",
+        "surfaces",
+        "component styling",
+        "density"
+      ],
+      "source": {
+        "reference": "references/application-visual-craft.md",
+        "heading": "2. Design a distinctive but usable product language",
+        "sha256": "3a950e8bb711521c5aa3b9a251dd33ad6b842e47611139a53404ab3192272294"
+      }
+    },
+    {
+      "id": "motion-direction",
+      "category": "motion",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE",
+        "REFINE"
+      ],
+      "terms": [
+        "animation",
+        "static",
+        "quiet",
+        "expressive",
+        "immersive",
+        "motion direction"
+      ],
+      "source": {
+        "reference": "references/motion-intelligence.md",
+        "heading": "Adaptive motion decision — required assessment, optional animation",
+        "sha256": "ac58740148ef14918b21665e830ba3a38083e052e196f2a05b08f737438f3065"
+      }
+    },
+    {
+      "id": "motion-trigger",
+      "category": "motion",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "hover",
+        "focus",
+        "scroll animation",
+        "tab transition",
+        "state feedback"
+      ],
+      "source": {
+        "reference": "references/motion-intelligence.md",
+        "heading": "Trigger and behavior contract",
+        "sha256": "b9aea8adc75a0a2bbc442fd75fb832b6e81ddd1846256b14d9e981394c99cb47"
+      }
+    },
+    {
+      "id": "motion-defaults",
+      "category": "motion",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "reduced motion",
+        "duration",
+        "transitions",
+        "performance",
+        "CSS animation"
+      ],
+      "source": {
+        "reference": "references/motion-intelligence.md",
+        "heading": "Implementation defaults (adapt, never hardcode as brand)",
+        "sha256": "04daa46573ff428d5740a4bf9df23e29f962728276097b967d7df28a42d26f10"
+      }
+    },
+    {
+      "id": "ux-states",
+      "category": "ux",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "loading state",
+        "empty state",
+        "error state",
+        "real data",
+        "dashboard states"
+      ],
+      "source": {
+        "reference": "references/dashboard-workflow.md",
+        "heading": "States must represent work",
+        "sha256": "66559bed15a1598268ae3f3be36849dcb366a772e136e8c52a407ec93cc3d4a3"
+      }
+    },
+    {
+      "id": "ux-grid",
+      "category": "ux",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "data table",
+        "pagination",
+        "selection",
+        "sorting",
+        "large dataset"
+      ],
+      "source": {
+        "reference": "references/data-grid-engine.md",
+        "heading": "Non-negotiable edge cases",
+        "sha256": "7f13caf4a037ee19623b76cccbf856f16a344176cfdb57658c672613cc3d7b04"
+      }
+    },
+    {
+      "id": "ux-regression",
+      "category": "ux",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "hard reload",
+        "overlay",
+        "scroll ownership",
+        "keyboard",
+        "runtime regression"
+      ],
+      "source": {
+        "reference": "references/ux-reliability-regressions.md",
+        "heading": "2. Runtime and output gates — exercise real states",
+        "sha256": "65ae84d8f7c85ccbd51d973b794700890e8de4a76d1d7ef4c3661e604a96d918"
+      }
+    },
+    {
+      "id": "ux-review",
+      "category": "ux",
+      "surface": "shared",
+      "modes": [
+        "REVIEW",
+        "REFINE"
+      ],
+      "terms": [
+        "audit",
+        "UI review",
+        "severity",
+        "visual defect",
+        "usability"
+      ],
+      "source": {
+        "reference": "references/ui-review.md",
+        "heading": "Review and prioritization",
+        "sha256": "9265d122a3df64f2ea77de0dbec8c387c930dfd74b9ba726091081e8920f1d4c"
+      }
+    },
+    {
+      "id": "ux-quality",
+      "category": "ux",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE",
+        "REVIEW"
+      ],
+      "terms": [
+        "quality gate",
+        "accessibility",
+        "responsive testing",
+        "browser inspection"
+      ],
+      "source": {
+        "reference": "references/quality-gates.md",
+        "heading": "Required inspection",
+        "sha256": "ee559669eaf2552ad23d64cc90aaf25cd98801ff72aa6a6ad1343ede985389a0"
+      }
+    },
+    {
+      "id": "stack-choice",
+      "category": "stack",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "EXPLORE"
+      ],
+      "terms": [
+        "technology stack",
+        "HTML",
+        "React",
+        "Next.js",
+        "GSAP",
+        "Three.js",
+        "framework"
+      ],
+      "source": {
+        "reference": "references/stack-router.md",
+        "heading": "Decision matrix",
+        "sha256": "5a4d0dbfe2754bece46e60998cade41d207737de29d3f4b9d9349da2d56d1aed"
+      }
+    },
+    {
+      "id": "stack-dependency",
+      "category": "stack",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE"
+      ],
+      "terms": [
+        "dependency",
+        "performance budget",
+        "WordPress",
+        "browser support"
+      ],
+      "source": {
+        "reference": "references/stack-router.md",
+        "heading": "Before picking dependencies",
+        "sha256": "6100900bd60f3239f865698d7ff16193cf24a41fca4494b8bba7ecf05e0fe099"
+      }
+    },
+    {
+      "id": "stack-css",
+      "category": "stack",
+      "surface": "shared",
+      "modes": [
+        "BUILD",
+        "REFINE"
+      ],
+      "terms": [
+        "modern CSS",
+        "progressive enhancement",
+        "browser compatibility"
+      ],
+      "source": {
+        "reference": "references/modern-css.md",
+        "heading": "Progressive enhancement pattern",
+        "sha256": "5435027c2a6f39e8b9ee3cb069e92a8770de6b4b0c95ae4e5b2ec86038fbec49"
+      }
+    },
+    {
+      "id": "stack-react",
+      "category": "stack",
+      "surface": "application",
+      "modes": [
+        "BUILD",
+        "REFINE"
+      ],
+      "terms": [
+        "React architecture",
+        "Next.js",
+        "component ownership",
+        "state management"
+      ],
+      "source": {
+        "reference": "references/react-architecture.md",
+        "heading": "Boundaries",
+        "sha256": "d161bade9004e2a5adf59dbd408e23ba5304033f6fd8150176ef84a94ef99131"
+      }
+    }
+  ]
+}

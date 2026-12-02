@@ -4,7 +4,7 @@ Install reviewed skills. Website source, templates, QA and Publisher remain priv
 
 Website: https://lab.tophive.dev/
 
-## Web & UI Design — v2.1.0 (Preview)
+## Web & UI Design — v2.7.0 (Preview)
 
 Install: `npx skills add mr-bappi/tophive-skills --skill th-design -g`
 Source: `skills/th-design/SKILL.md`

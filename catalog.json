@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "count": 8,
   "skills": [
     {
       "slug": "th-design",
       "name": "Web & UI Design",
-      "version": "2.1.0",
+      "version": "2.7.0",
       "category": "Design",
       "description": "Premium websites, complex dashboards, product interfaces and motion experiences",
       "source": "https://github.com/mr-bappi/tophive-skills/tree/main/skills/th-design",
       "download": "downloads/th-design-skill.zip",
-      "sha256": "ec036fc077849c52cb885a662e5a4b51e920334704a727629e064f9008b0ea03",
+      "sha256": "fae7900d29e0f08c5c45bbda8b9e6671c9918a99288a304cefd26c072f8d7f1f",
       "install": "npx skills add mr-bappi/tophive-skills --skill th-design -g",
       "tags": [
         "Websites",
